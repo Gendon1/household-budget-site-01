@@ -1,0 +1,6 @@
+[
+  { "file": "01-dashboard.png", "path": "#/", "viewport": { "width": 1280, "height": 720 } },
+  { "file": "02-perencana.png", "path": "#/perencana", "viewport": { "width": 1280, "height": 720 } },
+  { "file": "03-tujuan.png", "path": "#/tujuan", "viewport": { "width": 1280, "height": 720 } },
+  { "file": "04-ponsel.png", "path": "#/", "viewport": { "width": 390, "height": 844 } }
+]
